@@ -1,4 +1,4 @@
-module github.com/faetools/markrosemaker
+module github.com/faetools/module-base
 
 go 1.19
 

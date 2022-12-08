@@ -1,7 +1,6 @@
 {
   "htmlElements": {
     "tags": [
-      "a",
       "article",
       "body",
       "h1",
@@ -13,7 +12,8 @@
       "title"
     ],
     "classes": [
-      "title"
+      "home",
+      "taxonomy"
     ],
     "ids": null
   }
