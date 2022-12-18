@@ -4,3 +4,6 @@ module:
     - path: github.com/faetools/module-base
 build:
   writeStats: true
+languages:
+  en:
+    locale: en_US
