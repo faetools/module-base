@@ -6,5 +6,5 @@ replace github.com/faetools/module-base => ../
 
 require (
 	github.com/faetools/module-base v0.0.0-00010101000000-000000000000 // indirect
-	github.com/faetools/module-head v0.0.0-20230104021141-275cee50f707 // indirect
+	github.com/faetools/module-head v0.0.0-20230105143043-1ffa0fa119fc // indirect
 )
