@@ -1,6 +1,7 @@
 {
   "htmlElements": {
     "tags": [
+      "a",
       "article",
       "body",
       "h1",
@@ -8,12 +9,14 @@
       "header",
       "html",
       "link",
+      "main",
       "meta",
       "p",
       "script",
       "title"
     ],
     "classes": [
+      "404",
       "home",
       "taxonomy"
     ],
