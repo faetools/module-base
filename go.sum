@@ -6,10 +6,10 @@ github.com/faetools/module-columns v0.0.0-20230303175944-994e703bc7c1 h1:s1IVRe7
 github.com/faetools/module-columns v0.0.0-20230303175944-994e703bc7c1/go.mod h1:K7ql7pwpXqbO6fsv+10/n/7vyMCnvR6XEHtdBlyfxJI=
 github.com/faetools/module-formspree v0.0.0-20230303175929-7050caf74a4f h1:1rQyg0mL7KRbBgQ1qc+ImnAcRG4NmnnYE8idBpTIxHg=
 github.com/faetools/module-formspree v0.0.0-20230303175929-7050caf74a4f/go.mod h1:8rEBOTAB/dge/GnQmVRKuQy9s+OYOAsAWXP8IeNQkW8=
-github.com/faetools/module-giphy v0.0.0-20230303180025-689603942544 h1:vWOnEO7EtcgBJ7cMd5WvEQrrXDkn3kj796CimVPqV6A=
-github.com/faetools/module-giphy v0.0.0-20230303180025-689603942544/go.mod h1:InjWMc8ql0v/cD+LXLcZd3O4MWsyridXi8AVAsIlYAU=
-github.com/faetools/module-head v0.0.0-20230303180045-fac29cfa8f49 h1:POlUHhKOWDzec8DQystA4491JuyO2XCJHMQnPswsyE8=
-github.com/faetools/module-head v0.0.0-20230303180045-fac29cfa8f49/go.mod h1:7ScnM8RpaQLgnpNzT4RVZddpu0ekoDNHopEqwZFfKSA=
+github.com/faetools/module-giphy v0.0.0-20230305150524-25404d771745 h1:5oBdAaLntizzFH43OuNZBgpQbiMaYcbBeFmwnCWN/IU=
+github.com/faetools/module-giphy v0.0.0-20230305150524-25404d771745/go.mod h1:+hlE6Knn5gk8x7esAl9OCLYz87paTXcQsdGbYhD0yDI=
+github.com/faetools/module-head v0.0.0-20230305150541-7ec394a85481 h1:q+lkGpaNB0qPwCLh0KGXP5QCyMi0de11ETmFP4q8ovk=
+github.com/faetools/module-head v0.0.0-20230305150541-7ec394a85481/go.mod h1:eou7dHDwtZxISvjEAkDixXIc4qPMAyoHJ3gWuNNIcdA=
 github.com/faetools/module-loom v0.0.0-20230303175846-89cf42d65bb4 h1:wa7qveaoS1VmW1JRSQXwjnq1aVbpJ+35zi4Nz+Lq/+E=
 github.com/faetools/module-loom v0.0.0-20230303175846-89cf42d65bb4/go.mod h1:gze/IRp75gdQ1duOFD7lC96e0rnAV8jrd/UKuC++Ew8=
 github.com/faetools/module-paypal v0.0.0-20230303175934-748d8aef6f71 h1:ifw8aOyB14p01UQHfrxoXyqm+ctT91fryrzbkJxCCvs=
