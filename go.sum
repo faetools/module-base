@@ -8,8 +8,8 @@ github.com/faetools/module-formspree v0.0.0-20230303175929-7050caf74a4f h1:1rQyg
 github.com/faetools/module-formspree v0.0.0-20230303175929-7050caf74a4f/go.mod h1:8rEBOTAB/dge/GnQmVRKuQy9s+OYOAsAWXP8IeNQkW8=
 github.com/faetools/module-giphy v0.0.0-20230305150524-25404d771745 h1:5oBdAaLntizzFH43OuNZBgpQbiMaYcbBeFmwnCWN/IU=
 github.com/faetools/module-giphy v0.0.0-20230305150524-25404d771745/go.mod h1:+hlE6Knn5gk8x7esAl9OCLYz87paTXcQsdGbYhD0yDI=
-github.com/faetools/module-head v0.0.0-20230305233214-41359b715091 h1:ECwEINQPkAELus/8jfoShFcFJbJM2Q3cO7oTntw1vjE=
-github.com/faetools/module-head v0.0.0-20230305233214-41359b715091/go.mod h1:v815T8JtpJA/wUdZe1UMN3bTrnsSkwMDjSqkn8vi5F4=
+github.com/faetools/module-head v0.0.0-20230308185942-6219a945c088 h1:8u4n/kMK6wgsm7tLADp5i3iVjog/apcLPPBLPW1G07M=
+github.com/faetools/module-head v0.0.0-20230308185942-6219a945c088/go.mod h1:Mfumd4uD9serihW70WGF+WJoybZHMCxllsAa2AtKFt8=
 github.com/faetools/module-loom v0.0.0-20230303175846-89cf42d65bb4 h1:wa7qveaoS1VmW1JRSQXwjnq1aVbpJ+35zi4Nz+Lq/+E=
 github.com/faetools/module-loom v0.0.0-20230303175846-89cf42d65bb4/go.mod h1:gze/IRp75gdQ1duOFD7lC96e0rnAV8jrd/UKuC++Ew8=
 github.com/faetools/module-paypal v0.0.0-20230303175934-748d8aef6f71 h1:ifw8aOyB14p01UQHfrxoXyqm+ctT91fryrzbkJxCCvs=
