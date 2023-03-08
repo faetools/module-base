@@ -32,3 +32,4 @@ github.com/faetools/module-head v0.0.0-20230303180045-fac29cfa8f49/go.mod h1:7Sc
 github.com/faetools/module-head v0.0.0-20230305150541-7ec394a85481/go.mod h1:eou7dHDwtZxISvjEAkDixXIc4qPMAyoHJ3gWuNNIcdA=
 github.com/faetools/module-head v0.0.0-20230305233214-41359b715091/go.mod h1:v815T8JtpJA/wUdZe1UMN3bTrnsSkwMDjSqkn8vi5F4=
 github.com/faetools/module-head v0.0.0-20230308185942-6219a945c088/go.mod h1:Mfumd4uD9serihW70WGF+WJoybZHMCxllsAa2AtKFt8=
+github.com/faetools/module-head v0.0.0-20230308190846-3237fbf58da0/go.mod h1:wLSkFnjlQAx6Op5niu7460EFof8BvYZhkpGeP/Zw7pQ=
