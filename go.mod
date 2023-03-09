@@ -11,7 +11,7 @@ require (
 	github.com/faetools/module-head v0.0.0-20230308190846-3237fbf58da0 // indirect
 	github.com/faetools/module-loom v0.0.0-20230303175846-89cf42d65bb4 // indirect
 	github.com/faetools/module-paypal v0.0.0-20230303175934-748d8aef6f71 // indirect
-	github.com/faetools/module-podcast v0.0.0-20230308220154-4d2cda382086 // indirect
+	github.com/faetools/module-podcast v0.0.0-20230309000129-4c32f32232dc // indirect
 	github.com/faetools/module-spotify v0.0.0-20230303175936-909903e7af19 // indirect
 	github.com/faetools/module-stripe v0.0.0-20230303175931-94ba24ad094f // indirect
 	github.com/faetools/module-toc v0.0.0-20230303175919-d31f200583a5 // indirect
