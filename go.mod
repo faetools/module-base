@@ -3,17 +3,17 @@ module github.com/faetools/module-base
 go 1.20
 
 require (
-	github.com/faetools/module-callout v0.0.0-20230303175917-2164463f4b99 // indirect
-	github.com/faetools/module-color v0.0.0-20230303175857-2553c7c0ef26 // indirect
-	github.com/faetools/module-columns v0.0.0-20230303175944-994e703bc7c1 // indirect
-	github.com/faetools/module-formspree v0.0.0-20230303175929-7050caf74a4f // indirect
-	github.com/faetools/module-giphy v0.0.0-20230309230440-61ec610156dd // indirect
-	github.com/faetools/module-head v0.0.0-20230309230459-df45078a31ec // indirect
-	github.com/faetools/module-loom v0.0.0-20230303175846-89cf42d65bb4 // indirect
+	github.com/faetools/module-callout v0.0.0-20230319102808-31eb13b0ebc0 // indirect
+	github.com/faetools/module-color v0.0.0-20230319102755-a85b5208b7f9 // indirect
+	github.com/faetools/module-columns v0.0.0-20230319102822-bf5b12c5bee8 // indirect
+	github.com/faetools/module-formspree v0.0.0-20230319102814-0384b33c970e // indirect
+	github.com/faetools/module-giphy v0.0.0-20230319102846-c96062b5b959 // indirect
+	github.com/faetools/module-head v0.0.0-20230319102859-48684f0e4af2 // indirect
+	github.com/faetools/module-loom v0.0.0-20230319102748-adbe3c73caa5 // indirect
 	github.com/faetools/module-paypal v0.0.0-20230303175934-748d8aef6f71 // indirect
-	github.com/faetools/module-podcast v0.0.0-20230309230226-c63387635fcc // indirect
+	github.com/faetools/module-podcast v0.0.0-20230319102839-21b5428a2f8a // indirect
 	github.com/faetools/module-spotify v0.0.0-20230303175936-909903e7af19 // indirect
 	github.com/faetools/module-stripe v0.0.0-20230303175931-94ba24ad094f // indirect
 	github.com/faetools/module-toc v0.0.0-20230303175919-d31f200583a5 // indirect
-	github.com/faetools/module-toggle v0.0.0-20230303175953-ccf6d632f632 // indirect
+	github.com/faetools/module-toggle v0.0.0-20230319102828-f2755e96171a // indirect
 )
