@@ -7,6 +7,7 @@ require (
 	github.com/faetools/module-callout v0.0.0-20230606180007-2dcd03fb9d05 // indirect
 	github.com/faetools/module-color v0.0.0-20230606175954-49641fca1d84 // indirect
 	github.com/faetools/module-columns v0.0.0-20230606180027-1fbc9aecae5c // indirect
+	github.com/faetools/module-content v0.0.0-20230609114754-c35e65a71db8 // indirect
 	github.com/faetools/module-formspree v0.0.0-20230606180015-35bb4917f2b5 // indirect
 	github.com/faetools/module-giphy v0.0.0-20230606180050-e3e4c526bd10 // indirect
 	github.com/faetools/module-head v0.0.0-20230606184333-0f35f11973ca // indirect
