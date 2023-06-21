@@ -18,8 +18,8 @@ github.com/faetools/module-loom v0.0.0-20230606175949-74b062fe9527 h1:m99ZPBgmrT
 github.com/faetools/module-loom v0.0.0-20230606175949-74b062fe9527/go.mod h1:s95m38YpAApfr3iFfzvRHK7yZE9dW3nJPzORWA4PNfc=
 github.com/faetools/module-paypal v0.0.0-20230303175934-748d8aef6f71 h1:ifw8aOyB14p01UQHfrxoXyqm+ctT91fryrzbkJxCCvs=
 github.com/faetools/module-paypal v0.0.0-20230303175934-748d8aef6f71/go.mod h1:nvn1YBsFqJudv7AD8YI8v9odfJye8cEiBnUdF8IZa6g=
-github.com/faetools/module-podcast v0.0.0-20230605223538-2ef997d4a0a2 h1:pEAVH+SyTQxhAW4EO8o3D36qSdqq4zTBm0cqm8MG114=
-github.com/faetools/module-podcast v0.0.0-20230605223538-2ef997d4a0a2/go.mod h1:aHcIkwUOZS/eAsWm+xuDbWQaC2ITnVVtCLd//N9zctk=
+github.com/faetools/module-podcast v0.0.0-20230621133700-26b57778105b h1:HII4msrMuNyic0X+GG5KNBIUrpFm4oSiryLqzRyqbGA=
+github.com/faetools/module-podcast v0.0.0-20230621133700-26b57778105b/go.mod h1:aHcIkwUOZS/eAsWm+xuDbWQaC2ITnVVtCLd//N9zctk=
 github.com/faetools/module-spotify v0.0.0-20230303175936-909903e7af19 h1:fEcKiSOi76/z95ol/HEQcfWp5vf5Eipu18cNkup4u4Y=
 github.com/faetools/module-spotify v0.0.0-20230303175936-909903e7af19/go.mod h1:04Ac8oJu6k+dNB/1F+deKRTsm83DgGBJr1seLbTTy+g=
 github.com/faetools/module-stripe v0.0.0-20230303175931-94ba24ad094f h1:MGU7KotBWRpTi9swjrXpXbJgvhXf4fSQgJ9G9JDxz8w=

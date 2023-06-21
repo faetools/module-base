@@ -20,4 +20,4 @@
 # github.com/faetools/module-columns v0.0.0-20230606180027-1fbc9aecae5c
 # github.com/faetools/module-toggle v0.0.0-20230606180033-8e344e8f31e4
 # github.com/faetools/module-spotify v0.0.0-20230303175936-909903e7af19
-# github.com/faetools/module-podcast v0.0.0-20230605223538-2ef997d4a0a2
+# github.com/faetools/module-podcast v0.0.0-20230621133700-26b57778105b
