@@ -36,3 +36,5 @@ github.com/faetools/module-toc v0.0.0-20230303175919-d31f200583a5/go.mod h1:NJV4
 github.com/faetools/module-toggle v0.0.0-20230625035417-6b86517f0f67 h1:qveBwadI2i0ofOdCl1d6AwMwBM9s1tJhqoAlkG/OKs8=
 github.com/faetools/module-toggle v0.0.0-20230625035417-6b86517f0f67/go.mod h1:EJN30mbD6F05ADCUECEjogqZ01pv1AsH00QreuQ16Gc=
 github.com/faetools/module-util v0.0.0-20230425121001-a3521404dd32/go.mod h1:6V0H30fHTlRUCrL3GmGlUG9Yzr9d8XAtRZ1c97gpXqw=
+github.com/faetools/module-whatsapp v0.0.0-20230629204404-5d10d8893960 h1:oxJyFN1/cMima5EuriEJE0TWzA6gxaYLnQGcTUSAqK4=
+github.com/faetools/module-whatsapp v0.0.0-20230629204404-5d10d8893960/go.mod h1:iqYGatEbQiuq/KTmnMD/xoRfRilas6UnS3AaNOMs3F8=

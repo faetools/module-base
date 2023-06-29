@@ -19,4 +19,5 @@ require (
 	github.com/faetools/module-stripe v0.0.0-20230303175931-94ba24ad094f // indirect
 	github.com/faetools/module-toc v0.0.0-20230303175919-d31f200583a5 // indirect
 	github.com/faetools/module-toggle v0.0.0-20230625035417-6b86517f0f67 // indirect
+	github.com/faetools/module-whatsapp v0.0.0-20230629204404-5d10d8893960 // indirect
 )
