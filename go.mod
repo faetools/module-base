@@ -13,11 +13,12 @@ require (
 	github.com/faetools/module-head v0.0.0-20230625233311-69883fea78b7 // indirect
 	github.com/faetools/module-loom v0.0.0-20230625035343-7a13f8e240ab // indirect
 	github.com/faetools/module-money v0.0.0-20230628235706-31d021566340 // indirect
+	github.com/faetools/module-pagination v0.0.0-20230707231521-341238256a5c // indirect
 	github.com/faetools/module-paypal v0.0.0-20230303175934-748d8aef6f71 // indirect
 	github.com/faetools/module-podcast v0.0.0-20230625233256-c1b6b52b5f68 // indirect
 	github.com/faetools/module-spotify v0.0.0-20230303175936-909903e7af19 // indirect
 	github.com/faetools/module-stripe v0.0.0-20230303175931-94ba24ad094f // indirect
 	github.com/faetools/module-toc v0.0.0-20230303175919-d31f200583a5 // indirect
 	github.com/faetools/module-toggle v0.0.0-20230625035417-6b86517f0f67 // indirect
-	github.com/faetools/module-whatsapp v0.0.0-20230629210053-ab13c61900a1 // indirect
+	github.com/faetools/module-whatsapp v0.0.0-20230707233220-2db3308c4021 // indirect
 )
