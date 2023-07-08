@@ -23,4 +23,4 @@
 # github.com/faetools/module-podcast v0.0.0-20230625233256-c1b6b52b5f68
 # github.com/faetools/module-money v0.0.0-20230628235706-31d021566340
 # github.com/faetools/module-whatsapp v0.0.0-20230707233220-2db3308c4021
-# github.com/faetools/module-pagination v0.0.0-20230707235342-4b5aac040a27
+# github.com/faetools/module-pagination v0.0.0-20230708000211-d3e60f029148

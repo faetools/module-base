@@ -22,8 +22,8 @@ github.com/faetools/module-loom v0.0.0-20230625035343-7a13f8e240ab h1:HE+ELk0UsZ
 github.com/faetools/module-loom v0.0.0-20230625035343-7a13f8e240ab/go.mod h1:s95m38YpAApfr3iFfzvRHK7yZE9dW3nJPzORWA4PNfc=
 github.com/faetools/module-money v0.0.0-20230628235706-31d021566340 h1:TVmUbce+FabSnisiyejZ3nN2/wc+rA4zqB1er02Tayc=
 github.com/faetools/module-money v0.0.0-20230628235706-31d021566340/go.mod h1:d5ZcJ7OEzhOdHZcjqy5xz5eHxWq+GMj7303wWZF64ms=
-github.com/faetools/module-pagination v0.0.0-20230707235342-4b5aac040a27 h1:a/Wd0tJdPHdlZ4nWkkBItbt8Nhdqn/IrVPeAArd9Uv8=
-github.com/faetools/module-pagination v0.0.0-20230707235342-4b5aac040a27/go.mod h1:B5j6aOSX0/5T2nRwpD/nCOdI4ERZm5pmCO98Ha++rVs=
+github.com/faetools/module-pagination v0.0.0-20230708000211-d3e60f029148 h1:8Rv0CyJTWaJnV6AcuAlIjJHcxznuSWFKXW+X8x1t8VE=
+github.com/faetools/module-pagination v0.0.0-20230708000211-d3e60f029148/go.mod h1:B5j6aOSX0/5T2nRwpD/nCOdI4ERZm5pmCO98Ha++rVs=
 github.com/faetools/module-paypal v0.0.0-20230303175934-748d8aef6f71 h1:ifw8aOyB14p01UQHfrxoXyqm+ctT91fryrzbkJxCCvs=
 github.com/faetools/module-paypal v0.0.0-20230303175934-748d8aef6f71/go.mod h1:nvn1YBsFqJudv7AD8YI8v9odfJye8cEiBnUdF8IZa6g=
 github.com/faetools/module-podcast v0.0.0-20230625233256-c1b6b52b5f68 h1:m4oJF7K9n++kX4PHh3bHo7/J+C3p97aKqnllbFjEz4M=
