@@ -1,7 +1,7 @@
 github.com/faetools/module-calendly v0.0.0-20230606175604-c9670e55a169 h1:PMsOjlUgXHRREnlCeym+rWI3QH4L6yOEzEwi8F1ZyO0=
 github.com/faetools/module-calendly v0.0.0-20230606175604-c9670e55a169/go.mod h1:7VKWQWJ4C7exKTVBxmSXPY8eYjwja9IUXio0bWWbFQk=
-github.com/faetools/module-callout v0.0.0-20230709224735-a24a605547ee h1:RoJQBJAWhy5XRowRoIzPosCa1QquOrlyq8mhWjL+8m4=
-github.com/faetools/module-callout v0.0.0-20230709224735-a24a605547ee/go.mod h1:IyL+roCNETUctdYa2re+ThFz/R7zxI+DDVfN70+U3RU=
+github.com/faetools/module-callout v0.0.0-20230709225923-2cec368c7c2a h1:0emxG1ti8bqYVrxyEafElchqswIepGyMSxtSPGEmmh0=
+github.com/faetools/module-callout v0.0.0-20230709225923-2cec368c7c2a/go.mod h1:IyL+roCNETUctdYa2re+ThFz/R7zxI+DDVfN70+U3RU=
 github.com/faetools/module-color v0.0.0-20230625035347-737044e3a881 h1:cPAlo162VKjY2BFJKDIbD0m3RKu2OKYeblbEnojoU8k=
 github.com/faetools/module-color v0.0.0-20230625035347-737044e3a881/go.mod h1:O/W4Gi63ToTTYvZqhU9A4ahrR7Em4cWlQg8ADkXM02E=
 github.com/faetools/module-columns v0.0.0-20230625035412-d120a3193c72 h1:cXos1QmoSR5yPAwoayDwK1YcPoLQRZf2Jo+MUz0+724=
