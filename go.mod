@@ -9,7 +9,7 @@ require (
 	github.com/faetools/module-columns v0.0.0-20230625035412-d120a3193c72 // indirect
 	github.com/faetools/module-content v0.0.0-20230609114754-c35e65a71db8 // indirect
 	github.com/faetools/module-formspree v0.0.0-20230606180015-35bb4917f2b5 // indirect
-	github.com/faetools/module-giphy v0.0.0-20230625233300-9a3d79011ceb // indirect
+	github.com/faetools/module-giphy v0.0.0-20230712181414-6831f2b7c3f0 // indirect
 	github.com/faetools/module-head v0.0.0-20230625233311-69883fea78b7 // indirect
 	github.com/faetools/module-loom v0.0.0-20230625035343-7a13f8e240ab // indirect
 	github.com/faetools/module-money v0.0.0-20230628235706-31d021566340 // indirect

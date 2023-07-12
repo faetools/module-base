@@ -9,6 +9,7 @@ github.com/faetools/module-formspree v0.0.0-20230606180015-35bb4917f2b5/go.mod h
 github.com/faetools/module-giphy v0.0.0-20230625035437-7b4d11b9ad2b/go.mod h1:w3gd+grDDrVdW2fO1lAslItWCwuYbxKqPu0AYVWlfnI=
 github.com/faetools/module-giphy v0.0.0-20230625225139-5291d613cb85/go.mod h1:HrM1IjQt267zD9oXkU+cEqC5ETY4yWk5wS4CwO4zpH8=
 github.com/faetools/module-giphy v0.0.0-20230625233300-9a3d79011ceb/go.mod h1:egTqLUg+iofZcwVAENq5JCPy+Jdd13ihFynhWptXVpo=
+github.com/faetools/module-giphy v0.0.0-20230712181414-6831f2b7c3f0/go.mod h1:egTqLUg+iofZcwVAENq5JCPy+Jdd13ihFynhWptXVpo=
 github.com/faetools/module-gtm v0.0.0-20230303175955-b6ac3641ffed/go.mod h1:+aHdRn4l0PeCQtEwpmylgqxjBSuLgEPtelzffp+VudM=
 github.com/faetools/module-head v0.0.0-20221207225231-12076790e1f0 h1:5n7DDNs9Q37EsjzB4ZIsURmu5U4TU4N9i7b2kJ3aV8g=
 github.com/faetools/module-head v0.0.0-20221207225231-12076790e1f0/go.mod h1:Vi+gIk1zyyiCwj/HwSy33MFF/gZRMzpbwXSn3MVcWeE=
