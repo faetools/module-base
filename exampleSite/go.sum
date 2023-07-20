@@ -11,6 +11,7 @@ github.com/faetools/module-giphy v0.0.0-20230625225139-5291d613cb85/go.mod h1:Hr
 github.com/faetools/module-giphy v0.0.0-20230625233300-9a3d79011ceb/go.mod h1:egTqLUg+iofZcwVAENq5JCPy+Jdd13ihFynhWptXVpo=
 github.com/faetools/module-giphy v0.0.0-20230712181414-6831f2b7c3f0/go.mod h1:egTqLUg+iofZcwVAENq5JCPy+Jdd13ihFynhWptXVpo=
 github.com/faetools/module-giphy v0.0.0-20230719223746-3709f082fc5b/go.mod h1:QZOyzNH7CMI4D2SyYNxhPag+V7t7N0DMBiHc1q7U1AE=
+github.com/faetools/module-giphy v0.0.0-20230720173438-4f9b724d2959/go.mod h1:pX+nYL9Yu5lDq4ocXJJt8jml0gFCvnu+92cLIHWUZTw=
 github.com/faetools/module-gtm v0.0.0-20230303175955-b6ac3641ffed/go.mod h1:+aHdRn4l0PeCQtEwpmylgqxjBSuLgEPtelzffp+VudM=
 github.com/faetools/module-head v0.0.0-20221207225231-12076790e1f0 h1:5n7DDNs9Q37EsjzB4ZIsURmu5U4TU4N9i7b2kJ3aV8g=
 github.com/faetools/module-head v0.0.0-20221207225231-12076790e1f0/go.mod h1:Vi+gIk1zyyiCwj/HwSy33MFF/gZRMzpbwXSn3MVcWeE=
@@ -63,10 +64,12 @@ github.com/faetools/module-head v0.0.0-20230625035450-01dfc0b58509/go.mod h1:3N7
 github.com/faetools/module-head v0.0.0-20230625225150-addfdd2c835b/go.mod h1:KYjwyuN19khObhwavXBjIyJoIDRiRZX2hdi5yeV9zls=
 github.com/faetools/module-head v0.0.0-20230625233311-69883fea78b7/go.mod h1:dav+BKsS2zLor4tIvF6qcb3hGeFU9EFTLYD66wtPaT0=
 github.com/faetools/module-head v0.0.0-20230719224431-7fb48d0b2844/go.mod h1:aOSfk2xlq5GyhOyK82shc5rqBz7u89yTeDsFTFruORg=
+github.com/faetools/module-head v0.0.0-20230720173451-3fdfb396e667/go.mod h1:rJfR9c/wiY/Lc3tXOJQ3WyoVR05QqmdL0uNDujjO8/4=
 github.com/faetools/module-images v0.0.0-20230625035425-4bee33dbd22d/go.mod h1:LK+GHIDA/xqiZSGcJUQV8LHF7DCLPyyje9ZG1M0ugUo=
 github.com/faetools/module-images v0.0.0-20230625224936-dd635e161e42/go.mod h1:LK+GHIDA/xqiZSGcJUQV8LHF7DCLPyyje9ZG1M0ugUo=
 github.com/faetools/module-images v0.0.0-20230625233127-1eb31de8476a/go.mod h1:LK+GHIDA/xqiZSGcJUQV8LHF7DCLPyyje9ZG1M0ugUo=
 github.com/faetools/module-images v0.0.0-20230719222945-aaf81654636c/go.mod h1:LK+GHIDA/xqiZSGcJUQV8LHF7DCLPyyje9ZG1M0ugUo=
+github.com/faetools/module-images v0.0.0-20230720172917-f21c5572eced/go.mod h1:LK+GHIDA/xqiZSGcJUQV8LHF7DCLPyyje9ZG1M0ugUo=
 github.com/faetools/module-katex v0.0.0-20230625035351-37d2eaa0a25a/go.mod h1:gQbDHgA+xXYUziLr3QqHUAR4i3J0IlApGegOb9steiE=
 github.com/faetools/module-loom v0.0.0-20230625035343-7a13f8e240ab/go.mod h1:s95m38YpAApfr3iFfzvRHK7yZE9dW3nJPzORWA4PNfc=
 github.com/faetools/module-money v0.0.0-20230628235706-31d021566340/go.mod h1:d5ZcJ7OEzhOdHZcjqy5xz5eHxWq+GMj7303wWZF64ms=
@@ -78,6 +81,7 @@ github.com/faetools/module-podcast v0.0.0-20230625035433-c01a1d396582/go.mod h1:
 github.com/faetools/module-podcast v0.0.0-20230625225135-49dfbdfd737a/go.mod h1:LnGe0uawTlJXyR76XChaRZSScYQA+d5dllAiuG24e6w=
 github.com/faetools/module-podcast v0.0.0-20230625233256-c1b6b52b5f68/go.mod h1:QFPonqxTwNRAaCGI3bHvN0A/gLgIFdANoB+Sn2G4BHg=
 github.com/faetools/module-podcast v0.0.0-20230719223742-482f5cbdcc38/go.mod h1:jK5BDTelQp1EbXm42ET0h/RDgZdY73jO0miNLwGpVzM=
+github.com/faetools/module-podcast v0.0.0-20230720173433-4874cf24c062/go.mod h1:y2TDYgczu3daiHKlKCoAUlX3e19imDnRgEG1qm3qKdw=
 github.com/faetools/module-social v0.0.0-20230625035338-ed7e6f6afe49/go.mod h1:oEchJgPh9DatDMHUVKnPVrxW5GmUxCkl8UxBt3WSAho=
 github.com/faetools/module-spotify v0.0.0-20230303175936-909903e7af19/go.mod h1:04Ac8oJu6k+dNB/1F+deKRTsm83DgGBJr1seLbTTy+g=
 github.com/faetools/module-stripe v0.0.0-20230303175931-94ba24ad094f/go.mod h1:VdkYZe1Eou9/7DbK1yUkjgDkSkH3R7mS/tlSfYptq4k=
@@ -85,3 +89,4 @@ github.com/faetools/module-toc v0.0.0-20230303175919-d31f200583a5/go.mod h1:NJV4
 github.com/faetools/module-toggle v0.0.0-20230625035417-6b86517f0f67/go.mod h1:EJN30mbD6F05ADCUECEjogqZ01pv1AsH00QreuQ16Gc=
 github.com/faetools/module-whatsapp v0.0.0-20230707233220-2db3308c4021/go.mod h1:iqYGatEbQiuq/KTmnMD/xoRfRilas6UnS3AaNOMs3F8=
 github.com/faetools/module-whatsapp v0.0.0-20230719223734-7a497e50f5ad/go.mod h1:wh3kV1mFwJbIrhqCZUgKyS/+WAVsXkL794X7QiP/QlI=
+github.com/faetools/module-whatsapp v0.0.0-20230720173427-8eb000e3c28a/go.mod h1:CQ0bJlr1aq+FcjmPJSLuv8MXwxYddtfHHmWs7pA46s4=
