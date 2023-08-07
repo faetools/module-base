@@ -16,8 +16,8 @@
       "title"
     ],
     "classes": [
-      "404",
       "home",
+      "not-found",
       "taxonomy"
     ],
     "ids": null
