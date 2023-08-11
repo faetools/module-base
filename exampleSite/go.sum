@@ -177,6 +177,7 @@ github.com/faetools/module-spotify v0.0.0-20230303175936-909903e7af19/go.mod h1:
 github.com/faetools/module-spotify v0.0.0-20230806160918-f7311105e4e5/go.mod h1:04Ac8oJu6k+dNB/1F+deKRTsm83DgGBJr1seLbTTy+g=
 github.com/faetools/module-stripe v0.0.0-20230303175931-94ba24ad094f/go.mod h1:VdkYZe1Eou9/7DbK1yUkjgDkSkH3R7mS/tlSfYptq4k=
 github.com/faetools/module-stripe v0.0.0-20230806160913-862a27898fa0/go.mod h1:VdkYZe1Eou9/7DbK1yUkjgDkSkH3R7mS/tlSfYptq4k=
+github.com/faetools/module-stripe v0.0.0-20230811210921-3a39187ac6ac/go.mod h1:VdkYZe1Eou9/7DbK1yUkjgDkSkH3R7mS/tlSfYptq4k=
 github.com/faetools/module-toc v0.0.0-20230303175919-d31f200583a5/go.mod h1:NJV48UY21M5t+a6asfFjMl1evxoDHhKbshBECDVqMwU=
 github.com/faetools/module-toc v0.0.0-20230806160903-712291104dca/go.mod h1:NJV48UY21M5t+a6asfFjMl1evxoDHhKbshBECDVqMwU=
 github.com/faetools/module-toggle v0.0.0-20230625035417-6b86517f0f67/go.mod h1:EJN30mbD6F05ADCUECEjogqZ01pv1AsH00QreuQ16Gc=

@@ -31,8 +31,8 @@ github.com/faetools/module-podcast v0.0.0-20230811150517-8b2b27579273/go.mod h1:
 github.com/faetools/module-social v0.0.0-20230806160836-46b3f9d02d3b/go.mod h1:lSvWWOjs1yO8sSKGvw0EBv8A4HmtpKaOwhZQfBlzLWc=
 github.com/faetools/module-spotify v0.0.0-20230806160918-f7311105e4e5 h1:aDIu3pKytPhxXxafTeBuCxMXCAwE+HT2ObSTRFCatqI=
 github.com/faetools/module-spotify v0.0.0-20230806160918-f7311105e4e5/go.mod h1:04Ac8oJu6k+dNB/1F+deKRTsm83DgGBJr1seLbTTy+g=
-github.com/faetools/module-stripe v0.0.0-20230806160913-862a27898fa0 h1:NcN4MZH7n0dTdYoojp7/f27hGSLYmc07FjRRx1Evqfs=
-github.com/faetools/module-stripe v0.0.0-20230806160913-862a27898fa0/go.mod h1:VdkYZe1Eou9/7DbK1yUkjgDkSkH3R7mS/tlSfYptq4k=
+github.com/faetools/module-stripe v0.0.0-20230811210921-3a39187ac6ac h1:kMI2V2IMRuiqB67jUSIzvnJ5ATE4nG0XOwGfwfgcmvE=
+github.com/faetools/module-stripe v0.0.0-20230811210921-3a39187ac6ac/go.mod h1:VdkYZe1Eou9/7DbK1yUkjgDkSkH3R7mS/tlSfYptq4k=
 github.com/faetools/module-toc v0.0.0-20230806160903-712291104dca h1:IkVnySTikKZ+R9CDErUpA5pd3qrSIxPm3n/hWUM60wk=
 github.com/faetools/module-toc v0.0.0-20230806160903-712291104dca/go.mod h1:NJV48UY21M5t+a6asfFjMl1evxoDHhKbshBECDVqMwU=
 github.com/faetools/module-toggle v0.0.0-20230806160929-07a866a47654 h1:bPTtI9B3y6n/6ODJAX9F7Tsoi6t8LBYjW27jE5RzA2w=
