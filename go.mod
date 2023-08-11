@@ -9,16 +9,16 @@ require (
 	github.com/faetools/module-columns v0.0.0-20230806160924-2839a0c4a497 // indirect
 	github.com/faetools/module-content v0.0.0-20230806160720-e9f8f80c5ed7 // indirect
 	github.com/faetools/module-formspree v0.0.0-20230806160911-0a2183fda6fa // indirect
-	github.com/faetools/module-giphy v0.0.0-20230807153620-8f1936873c5e // indirect
-	github.com/faetools/module-head v0.0.0-20230807153630-6f3e3763b509 // indirect
+	github.com/faetools/module-giphy v0.0.0-20230811145158-7a622f01f088 // indirect
+	github.com/faetools/module-head v0.0.0-20230811145208-063320766214 // indirect
 	github.com/faetools/module-loom v0.0.0-20230806160842-16ba11aeddc0 // indirect
 	github.com/faetools/module-money v0.0.0-20230806160715-11c747efead0 // indirect
 	github.com/faetools/module-pagination v0.0.0-20230806160753-4429dec6ba3e // indirect
 	github.com/faetools/module-paypal v0.0.0-20230806160916-475ab6666c77 // indirect
-	github.com/faetools/module-podcast v0.0.0-20230807153615-8f19a6acf5dc // indirect
+	github.com/faetools/module-podcast v0.0.0-20230811145152-c46d709f83eb // indirect
 	github.com/faetools/module-spotify v0.0.0-20230806160918-f7311105e4e5 // indirect
 	github.com/faetools/module-stripe v0.0.0-20230806160913-862a27898fa0 // indirect
 	github.com/faetools/module-toc v0.0.0-20230806160903-712291104dca // indirect
 	github.com/faetools/module-toggle v0.0.0-20230806160929-07a866a47654 // indirect
-	github.com/faetools/module-whatsapp v0.0.0-20230807153609-3ed49e60e0c3 // indirect
+	github.com/faetools/module-whatsapp v0.0.0-20230811145146-a285ad003e0c // indirect
 )
