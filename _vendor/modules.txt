@@ -24,3 +24,4 @@
 # github.com/faetools/module-money v0.0.0-20230806160715-11c747efead0
 # github.com/faetools/module-whatsapp v0.0.0-20230811150511-7fe789410146
 # github.com/faetools/module-pagination v0.0.0-20230806160753-4429dec6ba3e
+# github.com/faetools/module-index v0.0.0-20230812163622-371587045a27
