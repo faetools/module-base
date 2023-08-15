@@ -1,10 +1,10 @@
 module github.com/faetools/module-base/exampleSite
 
-go 1.19
+go 1.21.0
 
 replace github.com/faetools/module-base => ../
 
 require (
 	github.com/faetools/module-base v0.0.0-00010101000000-000000000000 // indirect
-	github.com/faetools/module-head v0.0.0-20230811150532-938eed10ec07 // indirect
+	github.com/faetools/module-head v0.0.0-20230815142530-ad74098c3618 // indirect
 )
