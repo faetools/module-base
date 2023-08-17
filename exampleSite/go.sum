@@ -124,6 +124,7 @@ github.com/faetools/module-head v0.0.0-20230811150532-938eed10ec07/go.mod h1:hyZ
 github.com/faetools/module-head v0.0.0-20230815142530-ad74098c3618/go.mod h1:V+cHmwSkHip+8tsLRKZltaYLqXvLyADw6rgeO+CrpYg=
 github.com/faetools/module-head v0.0.0-20230815145858-e3f9db43ab37/go.mod h1:GxvNE1uEU/Ik6uJ9UGqwH1ClFZYAUvFWjR2/aKo8dU4=
 github.com/faetools/module-head v0.0.0-20230816214133-35dec98188c4/go.mod h1:pQp9R90QnqN8oj9/jsDLykvtvRj5FKkPo6TVP6GWHDs=
+github.com/faetools/module-i18n v0.0.0-20230817130150-7bd141f6f93e/go.mod h1:iW/js7gagjUjqcRSEwXXS6I+9tXNMBghjw/ceFeJhkc=
 github.com/faetools/module-images v0.0.0-20230625035425-4bee33dbd22d/go.mod h1:LK+GHIDA/xqiZSGcJUQV8LHF7DCLPyyje9ZG1M0ugUo=
 github.com/faetools/module-images v0.0.0-20230625224936-dd635e161e42/go.mod h1:LK+GHIDA/xqiZSGcJUQV8LHF7DCLPyyje9ZG1M0ugUo=
 github.com/faetools/module-images v0.0.0-20230625233127-1eb31de8476a/go.mod h1:LK+GHIDA/xqiZSGcJUQV8LHF7DCLPyyje9ZG1M0ugUo=

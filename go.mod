@@ -11,13 +11,13 @@ require (
 	github.com/faetools/module-formspree v0.0.0-20230816214028-e8a54fd6acc7 // indirect
 	github.com/faetools/module-giphy v0.0.0-20230816214118-a455b61ab7a3 // indirect
 	github.com/faetools/module-head v0.0.0-20230816214133-35dec98188c4 // indirect
+	github.com/faetools/module-i18n v0.0.0-20230817130150-7bd141f6f93e // indirect
 	github.com/faetools/module-index v0.0.0-20230816213826-9117ea3053e8 // indirect
 	github.com/faetools/module-loom v0.0.0-20230816213956-72bbdb8f14c8 // indirect
 	github.com/faetools/module-money v0.0.0-20230816213731-69d6c4b0b1f2 // indirect
 	github.com/faetools/module-pagination v0.0.0-20230816213905-962ccaf90efb // indirect
 	github.com/faetools/module-paypal v0.0.0-20230816214034-6b6f0832a6a9 // indirect
 	github.com/faetools/module-podcast v0.0.0-20230816214112-527d0e04f09e // indirect
-	github.com/faetools/module-query-params v0.0.0-20230816213743-32351f489a9a // indirect
 	github.com/faetools/module-spotify v0.0.0-20230816214036-068db02fb7de // indirect
 	github.com/faetools/module-stripe v0.0.0-20230816214031-897951b1b249 // indirect
 	github.com/faetools/module-toc v0.0.0-20230816214020-402cf4a0305b // indirect
