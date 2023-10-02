@@ -4,7 +4,7 @@ go 1.21.1
 
 require (
 	github.com/faetools/module-calendly v0.0.0-20230606175604-c9670e55a169 // indirect
-	github.com/faetools/module-callout v0.0.0-20231002175121-870ee13f238e // indirect
+	github.com/faetools/module-callout v0.0.0-20231002195520-1ddc76640406 // indirect
 	github.com/faetools/module-color v0.0.0-20230929213446-a2dd078e829a // indirect
 	github.com/faetools/module-columns v0.0.0-20231002175147-2d22fa6efbba // indirect
 	github.com/faetools/module-content v0.0.0-20230929213213-4aac682d6869 // indirect

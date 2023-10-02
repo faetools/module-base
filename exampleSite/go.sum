@@ -12,6 +12,7 @@ github.com/faetools/module-callout v0.0.0-20230825170927-0aca700bc328/go.mod h1:
 github.com/faetools/module-callout v0.0.0-20230827213648-0b6297c6e6e8/go.mod h1:OHB7vhdFHWd4y+NN/ZZiuMM4q6Q3JVgWtBhjp69nK8g=
 github.com/faetools/module-callout v0.0.0-20230929213504-94e4c21be943/go.mod h1:k84pviyyeRINfo4IpJbXFx6LmNhxL728oz5pk267ixI=
 github.com/faetools/module-callout v0.0.0-20231002175121-870ee13f238e/go.mod h1:k84pviyyeRINfo4IpJbXFx6LmNhxL728oz5pk267ixI=
+github.com/faetools/module-callout v0.0.0-20231002195520-1ddc76640406/go.mod h1:k84pviyyeRINfo4IpJbXFx6LmNhxL728oz5pk267ixI=
 github.com/faetools/module-color v0.0.0-20230625035347-737044e3a881/go.mod h1:O/W4Gi63ToTTYvZqhU9A4ahrR7Em4cWlQg8ADkXM02E=
 github.com/faetools/module-color v0.0.0-20230804235738-4c6f2d425450/go.mod h1:H/WJ6f22MPAsmkBB6UIJZcgdGJgrqJN9pGIgBXbRsog=
 github.com/faetools/module-color v0.0.0-20230806160847-97aae7c27cf5/go.mod h1:2bfxA6UjTd6gWP8Yri8TQFwrc7IuaUcezBWBsTTdPQA=
