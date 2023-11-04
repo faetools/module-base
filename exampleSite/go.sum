@@ -94,6 +94,7 @@ github.com/faetools/module-giphy v0.0.0-20231019174507-81788b2e50db/go.mod h1:1M
 github.com/faetools/module-giphy v0.0.0-20231027155422-a43c618b683e/go.mod h1:cHD3fuAjy0e1810eQCji/YUkLBrO1zajXhmBJ2RJxo0=
 github.com/faetools/module-giphy v0.0.0-20231031001801-ee4b535da2ab/go.mod h1:SbgQ5J1KgAbzHDUAQtdE+lG4jApLuPrThuUFXU6s1G4=
 github.com/faetools/module-giphy v0.0.0-20231104022800-b3928373e75b/go.mod h1:SbgQ5J1KgAbzHDUAQtdE+lG4jApLuPrThuUFXU6s1G4=
+github.com/faetools/module-giphy v0.0.0-20231104024353-b0a8b24695ef/go.mod h1:cic3pWVjwQ4DrhPa90y3iwx2oCie/y8Grco9CesjOkE=
 github.com/faetools/module-gtm v0.0.0-20230303175955-b6ac3641ffed/go.mod h1:+aHdRn4l0PeCQtEwpmylgqxjBSuLgEPtelzffp+VudM=
 github.com/faetools/module-gtm v0.0.0-20230806160932-71df6beb99a6/go.mod h1:+aHdRn4l0PeCQtEwpmylgqxjBSuLgEPtelzffp+VudM=
 github.com/faetools/module-gtm v0.0.0-20230816214051-cc88eb2ab8ef/go.mod h1:bVLaNm5h9Xu+VV/NPz9MUa8IXS/Ov304zrhlz3aAk/o=
@@ -179,6 +180,7 @@ github.com/faetools/module-head v0.0.0-20231019174523-7560708c9d0d/go.mod h1:E2d
 github.com/faetools/module-head v0.0.0-20231027155442-197f7960ef75/go.mod h1:sM0u6U0u7NFCHvUDG6R4MPDq66gzb7H1Abv0egmFDso=
 github.com/faetools/module-head v0.0.0-20231031001825-c8c5518f25fe/go.mod h1:tusjEdBg+KMR2OBWjwJ6CnR4q5T4GzWJSvr361qGwj8=
 github.com/faetools/module-head v0.0.0-20231104022817-515a2190fd07/go.mod h1:sY1o1BKypiclvcjW0LHbjWp3l5sqJx8GQEGdG6ko4Qs=
+github.com/faetools/module-head v0.0.0-20231104024403-4ca0a927ce1b/go.mod h1:ps8DXPSfCcR/DNCh3/HMoWkTpQIyyEv4gP/2fbCmLIc=
 github.com/faetools/module-i18n v0.0.0-20230817130150-7bd141f6f93e/go.mod h1:iW/js7gagjUjqcRSEwXXS6I+9tXNMBghjw/ceFeJhkc=
 github.com/faetools/module-i18n v0.0.0-20230929213219-46cd3edcc79a/go.mod h1:njJtYFY2axwSTP1AC/Tc8J818G1ZINd8DGxSucgkbLk=
 github.com/faetools/module-i18n v0.0.0-20231027154913-cd047b6590c1/go.mod h1:cNyYC6lYXAFze96RKogtZYKeW2I+/ZwsX22X+1r4VZ0=
@@ -306,6 +308,7 @@ github.com/faetools/module-podcast v0.0.0-20231019174500-9f4c80cd1e3c/go.mod h1:
 github.com/faetools/module-podcast v0.0.0-20231027155413-e20fe20e8ccc/go.mod h1:cTJ0vkseX7FW+achFFQJeMQPy/5/aPSYm9BOuzOkgWw=
 github.com/faetools/module-podcast v0.0.0-20231031001748-cd79db7e9b6a/go.mod h1:i6a8/Gdy1qz4CabbFB7/DvXlKYai9SNwq5ZKrwXImtE=
 github.com/faetools/module-podcast v0.0.0-20231104022752-6942e3b5a8ce/go.mod h1:Y0TzWMXHqhAv+p16LOuagGOFEE5mDqlVzRP9FWWmr8U=
+github.com/faetools/module-podcast v0.0.0-20231104024347-a37c39f46c91/go.mod h1:10WkM16hIIpdNlIwktwFFdOfrjSoGW3TewknnMR1fZo=
 github.com/faetools/module-query-params v0.0.0-20230816213743-32351f489a9a/go.mod h1:LH2IjpfLScboo3WdQTNfyKgiKzg+oQ1rKlWJj/Q6Drs=
 github.com/faetools/module-social v0.0.0-20230625035338-ed7e6f6afe49/go.mod h1:oEchJgPh9DatDMHUVKnPVrxW5GmUxCkl8UxBt3WSAho=
 github.com/faetools/module-social v0.0.0-20230731225939-035744581125/go.mod h1:Z0y9mAMtQiov394Lax6aOQbxVFQgmC01C6ydo0lUmxM=
