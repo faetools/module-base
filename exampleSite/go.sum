@@ -215,6 +215,8 @@ github.com/faetools/module-head v0.0.0-20231128163246-17e77c7bbb90/go.mod h1:zN8
 github.com/faetools/module-head v0.0.0-20231129104604-fc846b12c145/go.mod h1:xUYkW/9cBoW+HxNesQVRsgYuILgyJUPZav4uzW/1Y3g=
 github.com/faetools/module-head v0.0.0-20231201231344-0ccec9546aa5/go.mod h1:xVwMDj0LzpxUjQxeN38OPw0fyba99nu6WP4rAxVhmR4=
 github.com/faetools/module-head v0.0.0-20231219155107-eb22e6757047/go.mod h1:egyVLobPmlX85qZaJ9wGfYWB7Pi0TIhH+Dp8mvNBrPg=
+github.com/faetools/module-head v0.0.0-20240113161821-26e76cf0ad3a h1:eZpmqxruiE5CHpnjjYtxC6oaNtgvEfK6rG+menitNoQ=
+github.com/faetools/module-head v0.0.0-20240113161821-26e76cf0ad3a/go.mod h1:bbM90B5I1LQeKcNTaTt0MjD84ncHkfd1Lru3KUCtbp8=
 github.com/faetools/module-i18n v0.0.0-20230817130150-7bd141f6f93e/go.mod h1:iW/js7gagjUjqcRSEwXXS6I+9tXNMBghjw/ceFeJhkc=
 github.com/faetools/module-i18n v0.0.0-20230929213219-46cd3edcc79a/go.mod h1:njJtYFY2axwSTP1AC/Tc8J818G1ZINd8DGxSucgkbLk=
 github.com/faetools/module-i18n v0.0.0-20231027154913-cd047b6590c1/go.mod h1:cNyYC6lYXAFze96RKogtZYKeW2I+/ZwsX22X+1r4VZ0=
