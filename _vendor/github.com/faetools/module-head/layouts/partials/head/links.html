@@ -11,26 +11,26 @@
 	Pagination
 	Note that Google doesn't support these tags anymore but it's still useful to have them.
 	Documentation: https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/rel
-
-	TODO fix for: execute of template failed: template: partials/head/links.html:15:28: executing "partials/head/links.html" at <.Paginator>: error calling Paginator: pagination not supported for this page: kind: "page", path: "/not-wordpress"
 -->
-{{/*  
-{{ if not .IsHome }}{{ with .Paginator }}
-	{{ if .HasPrev }}
-		<link rel="prev" href="{{ .Prev.URL }}" />
-	{{ end }}
 
-	{{ if .HasNext }}
-		<link rel="next" href="{{ .Next.URL }}" />
+<!--
+	Pagination
+	Note that Google doesn't support these tags anymore but it's still useful to have them.
+	Documentation: https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/rel
 
-		<!--
-			Browsers will prefetch content when the prefetch <link> tag directs it to, giving the developer control over what resources should be prefetched.
-		-->
-		<link rel="prefetch" href="{{ .Next.URL }}" />
-	{{ end }}
-{{- end }}{{ end -}}
-  */}}
+	Browsers will prefetch content when the prefetch <link> tag directs it to, giving the developer control over what resources should be prefetched.
+-->
+{{ $pages := .Pages.ByWeight }}
 
+{{ with $pages.Next . }}
+	<link rel="prefetch" href="{{ .Permalink }}" />
+	<link rel="next" href="{{ .Permalink }}" />
+{{ end }}
+
+{{ with $pages.Prev . }}
+	<link rel="prefetch" href="{{ .Permalink }}" />
+	<link rel="prev" href="{{ .Prev.URL }}" />
+{{ end }}
 
 {{- /*
 	Reference alternative output formats.
