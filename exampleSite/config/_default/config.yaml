@@ -6,4 +6,5 @@ build:
   writeStats: true
 languages:
   en:
-    locale: en_US
+    params:
+      locale: en_US
