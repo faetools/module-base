@@ -96,6 +96,8 @@ github.com/faetools/module-pagination v0.0.0-20261219050713-d37089b09bac h1:CoKn
 github.com/faetools/module-pagination v0.0.0-20261219050713-d37089b09bac/go.mod h1:iwmqJE66Er84kzk2gB/568DUGpa9HcPv9gEP07MDq5s=
 github.com/faetools/module-paypal v0.0.0-20231031001647-1a4da4579300 h1:Ha18u38z6Noyj9cxy0QnkS6dZ6/aMz7MInADw9r8bPw=
 github.com/faetools/module-paypal v0.0.0-20231031001647-1a4da4579300/go.mod h1:YbQAX4jl3iNASWNpZuDV25Gj7gzLYAK9cCvipi52uHA=
+github.com/faetools/module-paypal v0.0.0-20261219170447-c9f2ac7341d0 h1:JUqGZdEn4s/O2qlYJ453nTkGNjpHe7JpaNM+lPinvXw=
+github.com/faetools/module-paypal v0.0.0-20261219170447-c9f2ac7341d0/go.mod h1:YbQAX4jl3iNASWNpZuDV25Gj7gzLYAK9cCvipi52uHA=
 github.com/faetools/module-podcast v0.0.0-20241224005905-9fc9760e07bb h1:D4V3YoCG7E+6l35kw77HaeqK5SmSHLxMcfv+HIaDwU8=
 github.com/faetools/module-podcast v0.0.0-20241224005905-9fc9760e07bb/go.mod h1:GZN5a+qOgIDQ6y3/dZPqDQctUT02ry/eVcVqw6xFmV8=
 github.com/faetools/module-podcast v0.0.0-20261217225833-6f6f349a877b h1:6A3mPAN6XSUC5iNtdt2kCpPO7VS1lHdDSdPlfa6su5k=

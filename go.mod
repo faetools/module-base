@@ -24,7 +24,7 @@ require (
 	github.com/faetools/module-loom v0.0.0-20261219050730-c9f1bdc91ce5 // indirect
 	github.com/faetools/module-money v0.0.0-20241221194441-642194b47d9f // indirect
 	github.com/faetools/module-pagination v0.0.0-20261219050713-d37089b09bac // indirect
-	github.com/faetools/module-paypal v0.0.0-20231031001647-1a4da4579300 // indirect
+	github.com/faetools/module-paypal v0.0.0-20261219170447-c9f2ac7341d0 // indirect
 	github.com/faetools/module-podcast v0.0.0-20261217225833-6f6f349a877b // indirect
 	github.com/faetools/module-render-link v0.0.0-20261219050401-affc8af7d22f // indirect
 	github.com/faetools/module-social v0.0.0-20261219051047-a221e62b7dcb // indirect

@@ -16,7 +16,7 @@
 # github.com/faetools/module-giphy v0.0.0-20241224005958-c9b56f72ddb3
 # github.com/faetools/module-formspree v0.0.0-20261219050731-6f746d0ac7a8
 # github.com/faetools/module-stripe v0.0.0-20261219050407-8d5f99fe3f2d
-# github.com/faetools/module-paypal v0.0.0-20231031001647-1a4da4579300
+# github.com/faetools/module-paypal v0.0.0-20261219170447-c9f2ac7341d0
 # github.com/faetools/module-columns v0.0.0-20261219050851-b2adeb85b450
 # github.com/faetools/module-toggle v0.0.0-20261216105347-65ec37ae6ec6
 # github.com/faetools/module-spotify v0.0.0-20261219050407-bac59a630f77
