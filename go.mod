@@ -22,7 +22,7 @@ require (
 	github.com/faetools/module-js-bundler v0.0.0-20261219050419-bee823bd0edf // indirect
 	github.com/faetools/module-katex v0.0.0-20261219231011-8874bdc9f4c7 // indirect
 	github.com/faetools/module-loom v0.0.0-20261219231037-e920ef4fb240 // indirect
-	github.com/faetools/module-money v0.0.0-20241221194441-642194b47d9f // indirect
+	github.com/faetools/module-money v0.0.0-20261220001730-b46abfecf150 // indirect
 	github.com/faetools/module-pagination v0.0.0-20261219231000-e6b5d41cd9b3 // indirect
 	github.com/faetools/module-paypal v0.0.0-20261219170447-c9f2ac7341d0 // indirect
 	github.com/faetools/module-podcast v0.0.0-20261219231217-cdc70e235275 // indirect
