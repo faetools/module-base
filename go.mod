@@ -12,12 +12,12 @@ require (
 	github.com/faetools/module-content v0.0.0-20261222170640-d9706384a78c // indirect
 	github.com/faetools/module-css-bundler v0.0.0-20261222170746-303a4324716d // indirect
 	github.com/faetools/module-formspree v0.0.0-20261222171131-16be514c9f51 // indirect
-	github.com/faetools/module-giphy v0.0.0-20261222171334-7055cc56330d // indirect
+	github.com/faetools/module-giphy v0.0.0-20261222231010-13b4dcb958c6 // indirect
 	github.com/faetools/module-gtm v0.0.0-20261222170641-b090b1353cf5 // indirect
-	github.com/faetools/module-head v0.0.0-20261222171506-b9a7660feb1f // indirect
+	github.com/faetools/module-head v0.0.0-20261222231151-830119ec2722 // indirect
 	github.com/faetools/module-helpers v0.0.0-20261222170624-73cadbde1b92 // indirect
 	github.com/faetools/module-i18n v0.0.0-20261222171043-66c87a57e80e // indirect
-	github.com/faetools/module-images v0.0.0-20261222171053-63381b7328b2 // indirect
+	github.com/faetools/module-images v0.0.0-20261222225033-5d664a8635bd // indirect
 	github.com/faetools/module-index v0.0.0-20261222170638-13243ebe3573 // indirect
 	github.com/faetools/module-js-bundler v0.0.0-20261222170704-649400fd4b05 // indirect
 	github.com/faetools/module-katex v0.0.0-20261222171101-a6930b36e505 // indirect
@@ -25,12 +25,12 @@ require (
 	github.com/faetools/module-money v0.0.0-20261222170635-55890cc665c5 // indirect
 	github.com/faetools/module-pagination v0.0.0-20261222171156-e949060bdaf9 // indirect
 	github.com/faetools/module-paypal v0.0.0-20261222170626-9e9f863630fd // indirect
-	github.com/faetools/module-podcast v0.0.0-20261222171413-4415d808c75d // indirect
+	github.com/faetools/module-podcast v0.0.0-20261222231058-16572051daeb // indirect
 	github.com/faetools/module-render-link v0.0.0-20261222170644-37edf6709f19 // indirect
 	github.com/faetools/module-social v0.0.0-20261222171357-8a8d4bc284bd // indirect
 	github.com/faetools/module-spotify v0.0.0-20261222170632-153d9a374bd4 // indirect
 	github.com/faetools/module-stripe v0.0.0-20261222170637-55eae6a83275 // indirect
 	github.com/faetools/module-toc v0.0.0-20261222170634-63e9a89dc7c9 // indirect
 	github.com/faetools/module-toggle v0.0.0-20261222171147-6157c1e02d77 // indirect
-	github.com/faetools/module-whatsapp v0.0.0-20261222171344-4dcf1304f037 // indirect
+	github.com/faetools/module-whatsapp v0.0.0-20261222231023-8a578065d29b // indirect
 )
