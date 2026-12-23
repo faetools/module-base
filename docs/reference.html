@@ -1,0 +1,44 @@
+<!-- raw HTML omitted -->
+<h1>Reference</h1>
+<p>The partials, shortcodes and render hooks of <code>github.com/faetools/module-base</code>, as their contracts document them.</p>
+<h2>Partials</h2>
+<ul>
+<li><a href="#bodyclass">body/class</a> returns the classes of the body tag of a page: its kind, so that CSS can target pages by kind, or not-found for the 404 page, as CSS cannot target the class 404.</li>
+<li><a href="#hooksbody-end">hooks/body-end</a> renders nothing: it is where sites and themes add what goes at the end of the body, after the scripts, by overriding it.</li>
+<li><a href="#htmlclass">html/class</a> returns the classes of the html tag of a page: none, as by default the html tag does not have a class.</li>
+</ul>
+<h3>body/class</h3>
+<p>body/class returns the classes of the body tag of a page: its kind, so that
+CSS can target pages by kind, or not-found for the 404 page, as CSS cannot
+target the class 404. Themes and sites override it to add classes.</p>
+<p>Takes <code>page.Page</code> as its dot.</p>
+<p>Returns <code>[]string</code>.</p>
+<p>Defined in <a href="../layouts/partials/body/class.html"><code>layouts/partials/body/class.html</code></a>.</p>
+<h3>hooks/body-end</h3>
+<p>hooks/body-end renders nothing: it is where sites and themes add what goes
+at the end of the body, after the scripts, by overriding it. The base layout
+gives it the page.</p>
+<p>Takes nothing.</p>
+<p>Defined in <a href="../layouts/partials/hooks/body-end.html"><code>layouts/partials/hooks/body-end.html</code></a>.</p>
+<h3>html/class</h3>
+<p>html/class returns the classes of the html tag of a page: none, as by
+default the html tag does not have a class. Themes and sites override it to
+add classes. It does not read the page the base layout gives it.</p>
+<p>Takes nothing.</p>
+<p>Returns <code>[]string</code>.</p>
+<p>Defined in <a href="../layouts/partials/html/class.html"><code>layouts/partials/html/class.html</code></a>.</p>
+<h2>Shortcodes</h2>
+<ul>
+<li><a href="#safehtml">safeHTML</a> writes Inner as it is, keeping the raw HTML that the site's Markdown renderer would leave out.</li>
+<li><a href="#u">u</a> renders Inner as inline Markdown on the page, underlined, and in a paragraph where the call starts its line and Inner does not end in a comma.</li>
+</ul>
+<h3>safeHTML</h3>
+<p>safeHTML writes Inner as it is, keeping the raw HTML that the site's
+Markdown renderer would leave out.</p>
+<p>Takes <code>template.HTML</code> between its tags.</p>
+<p>Defined in <a href="../layouts/shortcodes/safeHTML.html"><code>layouts/shortcodes/safeHTML.html</code></a>.</p>
+<h3>u</h3>
+<p>u renders Inner as inline Markdown on the page, underlined, and in a
+paragraph where the call starts its line and Inner does not end in a comma.</p>
+<p>Takes <code>template.HTML</code> between its tags.</p>
+<p>Defined in <a href="../layouts/shortcodes/u.html"><code>layouts/shortcodes/u.html</code></a>.</p>
