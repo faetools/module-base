@@ -1,5 +1,5 @@
-# github.com/faetools/module-head v0.0.0-20261225032629-2abf9483ee7c
-# github.com/faetools/module-katex v0.0.0-20261225031103-e3c4f8ccf50d
+# github.com/faetools/module-head v0.0.0-20261225110355-515639a56ce6
+# github.com/faetools/module-katex v0.0.0-20261225101541-c4c9c66c731f
 # github.com/faetools/module-css-bundler v0.0.0-20261225025143-bc5a64b1ffb0
 # github.com/faetools/module-gtm v0.0.0-20261224224903-ae095a905837
 # github.com/faetools/module-images v0.0.0-20261225030918-7e8f12093d7d
@@ -18,13 +18,13 @@
 # github.com/faetools/module-stripe v0.0.0-20261224224903-7ae284ab7798
 # github.com/faetools/module-paypal v0.0.0-20261224224904-018e1095e8cf
 # github.com/faetools/module-columns v0.0.0-20261225031100-33477d7a5cc2
-# github.com/faetools/module-toggle v0.0.0-20261225031038-74528372e73f
+# github.com/faetools/module-toggle v0.0.0-20261225101558-a3eba56e1a9d
 # github.com/faetools/module-spotify v0.0.0-20261224224858-79ae75a2a655
-# github.com/faetools/module-podcast v0.0.0-20261225032110-28676b5e297b
-# github.com/faetools/module-js-bundler v0.0.0-20261224224903-b39a192adf3e
+# github.com/faetools/module-podcast v0.0.0-20261225110330-9eb43e444909
+# github.com/faetools/module-js-bundler v0.0.0-20261225101110-0b8f472cce41
 # github.com/faetools/module-money v0.0.0-20261224224903-d8dbd963f9cc
 # github.com/faetools/module-whatsapp v0.0.0-20261225031119-8ca18c0890e9
 # github.com/faetools/module-pagination v0.0.0-20261225031055-bdf9e0762ea8
 # github.com/faetools/module-index v0.0.0-20261224224903-112bddea6961
-# github.com/faetools/module-i18n v0.0.0-20261224224920-e565e1682cb6
+# github.com/faetools/module-i18n v0.0.0-20261225110233-46ce4555ecec
 # github.com/faetools/module-bots v0.0.0-20261224224903-d203b19e6f60
