@@ -40,6 +40,8 @@ github.com/faetools/font-font-awesome v0.0.0-20261224235410-0e3c2f9da5bf h1:CSPp
 github.com/faetools/font-font-awesome v0.0.0-20261224235410-0e3c2f9da5bf/go.mod h1:kEwRcl9Hbn4afrW3oMYmlJhl9TuYS1TsVwjzxHZatOg=
 github.com/faetools/font-font-awesome v0.0.0-20261225031059-91a43e75d6e7 h1:rEcD5tHOTYkTizN32ysMbLGqitdSvcirLb4lgq0wlHw=
 github.com/faetools/font-font-awesome v0.0.0-20261225031059-91a43e75d6e7/go.mod h1:f7SyTHCEbOtO8QprYG1tsSqA27mtcqvMrFNQ/5kXWX8=
+github.com/faetools/font-font-awesome v0.0.0-20261226150438-2f0073715ca1 h1:rDsDbW8mYrFOEHWlxHL0UdaKajFBcMr2wmJbtCV7FLg=
+github.com/faetools/font-font-awesome v0.0.0-20261226150438-2f0073715ca1/go.mod h1:f7SyTHCEbOtO8QprYG1tsSqA27mtcqvMrFNQ/5kXWX8=
 github.com/faetools/module-bots v0.0.0-20240310122717-5381ac22dfe3 h1:gZ+n+Gna1n2c/RKLkVRSOFJrSSeVyjJ3AFp+gmja89M=
 github.com/faetools/module-bots v0.0.0-20240310122717-5381ac22dfe3/go.mod h1:TJ/iHjkwHWv7rvxTZyh6w6BdhgPtPZ1eZ+jXnIQXLXg=
 github.com/faetools/module-bots v0.0.0-20261218170551-ebe8962a170c h1:zTati1GqbQbww7bgt0CagWiDigJbCrUzsCR7UB/HoYA=
@@ -458,6 +460,8 @@ github.com/faetools/module-head v0.0.0-20261225032629-2abf9483ee7c h1:ylbM36vgJu
 github.com/faetools/module-head v0.0.0-20261225032629-2abf9483ee7c/go.mod h1:9Xr2OBF+JtbTAX6t8stJhYeVW78qVtonNheV/ZvhBc0=
 github.com/faetools/module-head v0.0.0-20261225110355-515639a56ce6 h1:WjDvdHGhAX1Me36/wwbJ/I2H+viPkoi57P/2wTRp4DI=
 github.com/faetools/module-head v0.0.0-20261225110355-515639a56ce6/go.mod h1:H7AsbsKSkigRoUGl11VT4MYBV+bUeALwPHlVc4xj4FA=
+github.com/faetools/module-head v0.0.0-20261226152832-bc8317c7ca70 h1:eYbh83tsUxN2+AaXRk4RzRlFSay1N5mS607Y8Pc9xH8=
+github.com/faetools/module-head v0.0.0-20261226152832-bc8317c7ca70/go.mod h1:G3CtlM/Xoqaj9w5+aYiC1/4tPV1iDy+5tHuilRaGvk8=
 github.com/faetools/module-helpers v0.0.0-20261218170538-d13ae059e9fc h1:IqFenMX0WrziCDy4bfPvvYm7oQKLV/ysIddSgCdxFjI=
 github.com/faetools/module-helpers v0.0.0-20261218170538-d13ae059e9fc/go.mod h1:HuAKjWHoPV/mmaapYiPxn3YxJKCdEDtNq7J4DDkru6I=
 github.com/faetools/module-helpers v0.0.0-20261219050356-1b628ef66ad0 h1:JCwBKvnVIiPaNhsXcTzWkPRoq0jfdMZFpJkhvqVwnCU=
@@ -846,6 +850,8 @@ github.com/faetools/module-podcast v0.0.0-20261225032110-28676b5e297b h1:so1T/o+
 github.com/faetools/module-podcast v0.0.0-20261225032110-28676b5e297b/go.mod h1:0VAnq+uCq5W7XXbM77hz5R0Qq19VWWNpvwRt0otLo5I=
 github.com/faetools/module-podcast v0.0.0-20261225110330-9eb43e444909 h1:V1VX5yHkNZm6xi/q9Dmw+vLI0D9vrOuAkOyYdhe+U5A=
 github.com/faetools/module-podcast v0.0.0-20261225110330-9eb43e444909/go.mod h1:beAB8ucPalip7gtch+q5pz9lrKeHUgSaNyNsl0u5OW4=
+github.com/faetools/module-podcast v0.0.0-20261226152550-f8a153246faa h1:sYng1goLD4QKXVkcvUcmjdyiFluHOhQn21QZu+vHDPI=
+github.com/faetools/module-podcast v0.0.0-20261226152550-f8a153246faa/go.mod h1:kfv4ysQLeLtj35ucM9yaxpgRT4SoBYHudkENzB/9WJ0=
 github.com/faetools/module-render-link v0.0.0-20261218170608-6e27cbbdd1fe h1:kmDGRpIUPtBpLtrwCo++sGkN+ooKmhTj7rB1zjBzxSM=
 github.com/faetools/module-render-link v0.0.0-20261218170608-6e27cbbdd1fe/go.mod h1:TMYedRgijesX1l1G2U9FThuTgOHBVHBFrvcCfEaMc2U=
 github.com/faetools/module-render-link v0.0.0-20261219050401-affc8af7d22f h1:ryKCOyPkoMOSZvA4owyXcZan2waqvw/Lx5Yqju9o5dM=
@@ -916,6 +922,8 @@ github.com/faetools/module-social v0.0.0-20261225000132-d8c73f9b3c5b h1:AWeaeewr
 github.com/faetools/module-social v0.0.0-20261225000132-d8c73f9b3c5b/go.mod h1:qmyfVMEm6BXYtPUr6kQ53rIjwBUXi1Dw0XQKQ7fBMvo=
 github.com/faetools/module-social v0.0.0-20261225032104-c23821f64f3b h1:aQOD9sDdnLK2sW3ZHe0YzVaRfw8bzwOv9Ve4E3kj6g4=
 github.com/faetools/module-social v0.0.0-20261225032104-c23821f64f3b/go.mod h1:ZY26PAIUctiXgeQ5+mS/guVfqhFtUpiVi1hswnPXTSw=
+github.com/faetools/module-social v0.0.0-20261226152544-91735a18dcef h1:Ho650HtDTbkk4hdJdP8JXILvY/3U+uBa3Fn5cNTz+dU=
+github.com/faetools/module-social v0.0.0-20261226152544-91735a18dcef/go.mod h1:waXgJl3LVt+NUIIbIUyPxsiZGuK+sTot1g/QKKbLGQk=
 github.com/faetools/module-spotify v0.0.0-20241220220528-2b309d3908e9 h1:d+x5lFqkX4HZsInlvUTXZLGxptfVG6UsXFNkHUSoKAM=
 github.com/faetools/module-spotify v0.0.0-20241220220528-2b309d3908e9/go.mod h1:eOTuo61D6Jzla680rbu/4r/WKhdY7ajfnWW6EcFz8wI=
 github.com/faetools/module-spotify v0.0.0-20261218170549-4fdca69545dd h1:MwEFQW3AwdvooHOP4XIkhhYix6SOpsFeCsfdp4qHbHY=
