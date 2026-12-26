@@ -3,6 +3,36 @@
 
 [![Template Reference](https://img.shields.io/badge/reference-templates-blue)](docs/reference.md) ![Template Coverage](https://img.shields.io/badge/template_coverage-71%25-yellowgreen)
 
+<h3 align="center">The base of a Hugo site, with the other faetools modules in it</h3>
+
+A Hugo module that a theme or a site starts from. It brings the base layout and the 404 page, and imports the other faetools modules: the head and its metadata, the style and script bundles, images, and the shortcodes for callouts, columns, toggles, forms, payments, videos and more. `config/_default/config.yaml` lists them.
+
+## Usage
+
+Import the module in the site's configuration:
+
+```yaml
+module:
+  imports:
+    - path: github.com/faetools/module-base
+```
+
+A layout then only fills the `main` block, as the [example site](exampleSite/layouts/_default/single.html) does:
+
+```go-html-template
+{{ define "main" }}
+<article>
+	<h1>{{ .Title }}</h1>
+	{{ partialCached "content" . . }}
+</article>
+{{ end }}
+```
+
+To change the rest, put a partial of the same name into the site: `html/class` and `body/class` for the classes of the two tags, and `hooks/body-end` for what comes after the scripts. A layout `404.html` replaces the 404 page.
+
+Two shortcodes are its own: `u` underlines text, and `safeHTML` keeps HTML that Markdown would leave out.
+
 ## Additional Information
 
 - [**Template Reference**](docs/reference.md): the partials, shortcodes and render hooks, as their contracts document them.
+- [**Roadmap**](docs/roadmap.md): what is planned and not yet done.
