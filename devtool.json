@@ -1,13 +1,13 @@
 {
 	"description": "Hugo module a theme or site starts from: the base layout, a 404 page and the other faetools modules.",
 	"coverage": 100,
-	"devtoolVersion": "v0.0.0-20261227010236-2626a4e0ee54",
+	"devtoolVersion": "v0.0.0-20261227144107-0c6fdc41e34b",
 	"kind": "hugo",
 	"reviewed": "2026-12-26T15:23:31Z",
 	"private": true,
 	"tools": {
 		"gotmplfmt": "v0.5.0",
-		"hugo": "v0.173.1",
+		"hugo": "v0.173.2",
 		"sass": "v2.3.0",
 		"sass-migrator": "v2.7.0"
 	}
