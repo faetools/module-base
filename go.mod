@@ -4,7 +4,7 @@ go 1.23.2
 
 require (
 	github.com/faetools/font-font-awesome v0.0.0-20261227050210-58392a70535f // indirect
-	github.com/faetools/module-bots v0.0.0-20261224224903-d203b19e6f60 // indirect
+	github.com/faetools/module-bots v0.0.0-20261227161852-c1e68f47abdf // indirect
 	github.com/faetools/module-calendly v0.0.0-20261224224858-70014c0899a0 // indirect
 	github.com/faetools/module-callout v0.0.0-20261227132919-82ba73cbce54 // indirect
 	github.com/faetools/module-color v0.0.0-20261227050156-3888b02b136a // indirect

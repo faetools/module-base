@@ -1,7 +1,7 @@
 github.com/faetools/font-font-awesome v0.0.0-20261227050210-58392a70535f h1:V5V4M/zXtTCwJZrOx2bdTCP3ozibqSRmcpjPV6THkK4=
 github.com/faetools/font-font-awesome v0.0.0-20261227050210-58392a70535f/go.mod h1:Nn/PNCij8n9HJ+vm+6h0rfKsypXVOtLBePLbOluwI2E=
-github.com/faetools/module-bots v0.0.0-20261224224903-d203b19e6f60 h1:p4MnuxF9RvYmH9JDvQHQ33/3+wogM2ceJ8HkDHIowTQ=
-github.com/faetools/module-bots v0.0.0-20261224224903-d203b19e6f60/go.mod h1:TJ/iHjkwHWv7rvxTZyh6w6BdhgPtPZ1eZ+jXnIQXLXg=
+github.com/faetools/module-bots v0.0.0-20261227161852-c1e68f47abdf h1:5N+JRzwmK3veunjU08NZSrVqMmpVXv7ui9w31CbmGmM=
+github.com/faetools/module-bots v0.0.0-20261227161852-c1e68f47abdf/go.mod h1:TJ/iHjkwHWv7rvxTZyh6w6BdhgPtPZ1eZ+jXnIQXLXg=
 github.com/faetools/module-calendly v0.0.0-20261224224858-70014c0899a0 h1:Lb3/w7Tvie6CMUty9nss3pmr0H84G9foWoE+JyMpj54=
 github.com/faetools/module-calendly v0.0.0-20261224224858-70014c0899a0/go.mod h1:7VKWQWJ4C7exKTVBxmSXPY8eYjwja9IUXio0bWWbFQk=
 github.com/faetools/module-callout v0.0.0-20261227132919-82ba73cbce54 h1:MTqmhihgWKGrd2uJAzxHtRJpLh8LHHs5EldDvJ6FGp4=
