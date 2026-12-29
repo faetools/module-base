@@ -1,7 +1,7 @@
 {
 	"description": "Hugo module a theme or site starts from: the base layout, a 404 page and the other faetools modules.",
 	"coverage": 100,
-	"devtoolVersion": "v0.0.0-20261227144107-0c6fdc41e34b",
+	"devtoolVersion": "v0.0.0-20261229175636-f76dfc8bb70b",
 	"kind": "hugo",
 	"reviewed": "2026-12-26T15:23:31Z",
 	"private": true,
