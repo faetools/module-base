@@ -17,8 +17,8 @@ require (
 	github.com/faetools/module-formspree v0.0.0-20261230050445-355e7cf6d201 // indirect
 	github.com/faetools/module-giphy v0.0.0-20261230050450-813c5c9183e2 // indirect
 	github.com/faetools/module-gtm v0.0.0-20261230170214-b7b2276dd86a // indirect
-	github.com/faetools/module-head v0.0.0-20261230171020-8af16edc977a // indirect
-	github.com/faetools/module-helpers v0.0.0-20261229204616-c284020dd485 // indirect
+	github.com/faetools/module-head v0.0.0-20261230180426-1fc075ad5e67 // indirect
+	github.com/faetools/module-helpers v0.0.0-20261230182554-c90404a83fe6 // indirect
 	github.com/faetools/module-i18n v0.0.0-20261229204703-3e2fb9064737 // indirect
 	github.com/faetools/module-images v0.0.0-20261229204717-b64b06606fd3 // indirect
 	github.com/faetools/module-index v0.0.0-20261229204616-045c728dfa6d // indirect
